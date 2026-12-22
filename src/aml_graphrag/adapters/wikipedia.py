@@ -4,7 +4,7 @@ import httpx
 
 API = "https://en.wikipedia.org/w/api.php"
 # Wikipedia throttles anonymous clients that don't say who they are
-USER_AGENT = "aml-graphrag/0.1 (https://github.com/Gaova777/aml-graphrag)"
+USER_AGENT = "aml-graphrag/0.1 (https://github.com/JdgoGaova7/aml-graphrag)"
 
 
 class Wikipedia:
