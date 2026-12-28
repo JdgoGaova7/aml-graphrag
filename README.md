@@ -129,6 +129,8 @@ can be fetched again exactly as it was.
 
 ## Credits and licenses
 
+- Project idea: number 5 in Maryam Miradi's video
+  [*9 AI Agent Architectures You Must Build to Stand Out*](https://www.youtube.com/watch?v=NcnYOLoCmxU).
 - Corpus: English Wikipedia, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); article list and
   revisions in [`data/corpus/manifest.json`](data/corpus/manifest.json).
 - Elliptic data set: Weber et al., *Anti-Money Laundering in Bitcoin: Experimenting with Graph Convolutional Networks
